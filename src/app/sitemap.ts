@@ -1,5 +1,6 @@
 import { SITE } from "@/lib/content";
 import { locales } from "@/i18n/config";
+import { isAlbumProtected } from "@/lib/gallery-access";
 import { galleryAlbums } from "@/lib/gallery-catalog";
 
 export default function sitemap() {
@@ -27,7 +28,7 @@ export default function sitemap() {
       priority: 0.8,
     })),
     ...locales.flatMap((locale) =>
-      galleryAlbums.map((album) => ({
+      galleryAlbums.filter((album) => !isAlbumProtected(album.slug)).map((album) => ({
         url: `${SITE.url}/${locale}/galerie/alben/${album.slug}`,
         lastModified: now,
         changeFrequency: "weekly" as const,

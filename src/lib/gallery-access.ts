@@ -7,6 +7,7 @@
 const albumPasswords: Record<string, string> = {
   // Soft gate for share testing — not real security
   "fastnacht-franken-2027-br": "Fastnacht2027",
+  "assetmetrix-christmas-party-2026": "AssetMetrix2026",
 };
 
 export function isAlbumProtected(slug: string): boolean {
