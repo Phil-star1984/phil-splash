@@ -49,10 +49,10 @@ export const galleryAlbums: GalleryAlbum[] = [
         "height": 1600
       },
       {
-        "id": "amx-03-portraet-1",
-        "title": "Porträt 1",
-        "src": "/gallery/albums/assetmetrix-christmas-party-2026/03_Portraet_1.jpg",
-        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/03_Portraet_1.jpg",
+        "id": "amx-03-jital",
+        "title": "Jital",
+        "src": "/gallery/albums/assetmetrix-christmas-party-2026/03_Jital.jpg",
+        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/03_Jital.jpg",
         "width": 1131,
         "height": 1600
       },
@@ -129,10 +129,10 @@ export const galleryAlbums: GalleryAlbum[] = [
         "height": 1600
       },
       {
-        "id": "amx-13-portraet-2",
-        "title": "Porträt 2",
-        "src": "/gallery/albums/assetmetrix-christmas-party-2026/13_Portraet_2.jpg",
-        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/13_Portraet_2.jpg",
+        "id": "amx-13-andrej",
+        "title": "Andrej",
+        "src": "/gallery/albums/assetmetrix-christmas-party-2026/13_Andrej.jpg",
+        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/13_Andrej.jpg",
         "width": 1131,
         "height": 1600
       },
@@ -193,10 +193,10 @@ export const galleryAlbums: GalleryAlbum[] = [
         "height": 1600
       },
       {
-        "id": "amx-21-portraet-3",
-        "title": "Porträt 3",
-        "src": "/gallery/albums/assetmetrix-christmas-party-2026/21_Portraet_3.jpg",
-        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/21_Portraet_3.jpg",
+        "id": "amx-21-anamaya",
+        "title": "Anamaya",
+        "src": "/gallery/albums/assetmetrix-christmas-party-2026/21_Anamaya.jpg",
+        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/21_Anamaya.jpg",
         "width": 1131,
         "height": 1600
       },
@@ -209,10 +209,10 @@ export const galleryAlbums: GalleryAlbum[] = [
         "height": 1600
       },
       {
-        "id": "amx-23-portraet-4",
-        "title": "Porträt 4",
-        "src": "/gallery/albums/assetmetrix-christmas-party-2026/23_Portraet_4.jpg",
-        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/23_Portraet_4.jpg",
+        "id": "amx-23-nishtha",
+        "title": "Nishtha",
+        "src": "/gallery/albums/assetmetrix-christmas-party-2026/23_Nishtha.jpg",
+        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/23_Nishtha.jpg",
         "width": 1131,
         "height": 1600
       },
@@ -257,10 +257,10 @@ export const galleryAlbums: GalleryAlbum[] = [
         "height": 1600
       },
       {
-        "id": "amx-29-portraet-5",
-        "title": "Porträt 5",
-        "src": "/gallery/albums/assetmetrix-christmas-party-2026/29_Portraet_5.jpg",
-        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/29_Portraet_5.jpg",
+        "id": "amx-29-amal",
+        "title": "Amal",
+        "src": "/gallery/albums/assetmetrix-christmas-party-2026/29_Amal.jpg",
+        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/29_Amal.jpg",
         "width": 1131,
         "height": 1600
       },
@@ -297,18 +297,18 @@ export const galleryAlbums: GalleryAlbum[] = [
         "height": 1600
       },
       {
-        "id": "amx-34-portraet-6",
-        "title": "Porträt 6",
-        "src": "/gallery/albums/assetmetrix-christmas-party-2026/34_Portraet_6.jpg",
-        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/34_Portraet_6.jpg",
+        "id": "amx-34-ziee",
+        "title": "Ziee",
+        "src": "/gallery/albums/assetmetrix-christmas-party-2026/34_Ziee.jpg",
+        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/34_Ziee.jpg",
         "width": 1131,
         "height": 1600
       },
       {
-        "id": "amx-35-portraet-7",
-        "title": "Porträt 7",
-        "src": "/gallery/albums/assetmetrix-christmas-party-2026/35_Portraet_7.jpg",
-        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/35_Portraet_7.jpg",
+        "id": "amx-35-evert",
+        "title": "Evert",
+        "src": "/gallery/albums/assetmetrix-christmas-party-2026/35_Evert.jpg",
+        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/35_Evert.jpg",
         "width": 1131,
         "height": 1600
       },
@@ -321,10 +321,10 @@ export const galleryAlbums: GalleryAlbum[] = [
         "height": 1600
       },
       {
-        "id": "amx-37-long",
-        "title": "Long",
-        "src": "/gallery/albums/assetmetrix-christmas-party-2026/37_Long.jpg",
-        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/37_Long.jpg",
+        "id": "amx-37-lena",
+        "title": "Lena",
+        "src": "/gallery/albums/assetmetrix-christmas-party-2026/37_Lena.jpg",
+        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/37_Lena.jpg",
         "width": 1131,
         "height": 1600
       },
@@ -369,26 +369,26 @@ export const galleryAlbums: GalleryAlbum[] = [
         "height": 1600
       },
       {
-        "id": "amx-43-portraet-8",
-        "title": "Porträt 8",
-        "src": "/gallery/albums/assetmetrix-christmas-party-2026/43_Portraet_8.jpg",
-        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/43_Portraet_8.jpg",
+        "id": "amx-43-sriranjani",
+        "title": "Sriranjani",
+        "src": "/gallery/albums/assetmetrix-christmas-party-2026/43_Sriranjani.jpg",
+        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/43_Sriranjani.jpg",
         "width": 1131,
         "height": 1600
       },
       {
-        "id": "amx-44-portraet-9",
-        "title": "Porträt 9",
-        "src": "/gallery/albums/assetmetrix-christmas-party-2026/44_Portraet_9.jpg",
-        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/44_Portraet_9.jpg",
+        "id": "amx-44-petra-2",
+        "title": "Petra",
+        "src": "/gallery/albums/assetmetrix-christmas-party-2026/44_Petra_2.jpg",
+        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/44_Petra_2.jpg",
         "width": 1131,
         "height": 1600
       },
       {
-        "id": "amx-45-portraet-10",
-        "title": "Porträt 10",
-        "src": "/gallery/albums/assetmetrix-christmas-party-2026/45_Portraet_10.jpg",
-        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/45_Portraet_10.jpg",
+        "id": "amx-45-mathis",
+        "title": "Mathis",
+        "src": "/gallery/albums/assetmetrix-christmas-party-2026/45_Mathis.jpg",
+        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/45_Mathis.jpg",
         "width": 1131,
         "height": 1600
       },
@@ -401,18 +401,18 @@ export const galleryAlbums: GalleryAlbum[] = [
         "height": 1600
       },
       {
-        "id": "amx-47-kristina",
-        "title": "Kristina",
-        "src": "/gallery/albums/assetmetrix-christmas-party-2026/47_Kristina.jpg",
-        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/47_Kristina.jpg",
+        "id": "amx-47-krishna",
+        "title": "Krishna",
+        "src": "/gallery/albums/assetmetrix-christmas-party-2026/47_Krishna.jpg",
+        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/47_Krishna.jpg",
         "width": 1131,
         "height": 1600
       },
       {
-        "id": "amx-48-portraet-11",
-        "title": "Porträt 11",
-        "src": "/gallery/albums/assetmetrix-christmas-party-2026/48_Portraet_11.jpg",
-        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/48_Portraet_11.jpg",
+        "id": "amx-48-nuria",
+        "title": "Nuria",
+        "src": "/gallery/albums/assetmetrix-christmas-party-2026/48_Nuria.jpg",
+        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/48_Nuria.jpg",
         "width": 1131,
         "height": 1600
       },
@@ -441,10 +441,10 @@ export const galleryAlbums: GalleryAlbum[] = [
         "height": 1600
       },
       {
-        "id": "amx-52-felina",
-        "title": "Felina",
-        "src": "/gallery/albums/assetmetrix-christmas-party-2026/52_Felina.jpg",
-        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/52_Felina.jpg",
+        "id": "amx-52-feline",
+        "title": "Feline",
+        "src": "/gallery/albums/assetmetrix-christmas-party-2026/52_Feline.jpg",
+        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/52_Feline.jpg",
         "width": 1131,
         "height": 1600
       },
@@ -473,26 +473,26 @@ export const galleryAlbums: GalleryAlbum[] = [
         "height": 1600
       },
       {
-        "id": "amx-56-gazi",
-        "title": "Gazi",
-        "src": "/gallery/albums/assetmetrix-christmas-party-2026/56_Gazi.jpg",
-        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/56_Gazi.jpg",
+        "id": "amx-56-gouri",
+        "title": "Gouri",
+        "src": "/gallery/albums/assetmetrix-christmas-party-2026/56_Gouri.jpg",
+        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/56_Gouri.jpg",
         "width": 1131,
         "height": 1600
       },
       {
-        "id": "amx-57-portraet-12",
-        "title": "Porträt 12",
-        "src": "/gallery/albums/assetmetrix-christmas-party-2026/57_Portraet_12.jpg",
-        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/57_Portraet_12.jpg",
+        "id": "amx-57-caecilia",
+        "title": "Cäcilia",
+        "src": "/gallery/albums/assetmetrix-christmas-party-2026/57_Caecilia.jpg",
+        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/57_Caecilia.jpg",
         "width": 1131,
         "height": 1600
       },
       {
-        "id": "amx-58-portraet-13",
-        "title": "Porträt 13",
-        "src": "/gallery/albums/assetmetrix-christmas-party-2026/58_Portraet_13.jpg",
-        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/58_Portraet_13.jpg",
+        "id": "amx-58-johannes",
+        "title": "Johannes",
+        "src": "/gallery/albums/assetmetrix-christmas-party-2026/58_Johannes.jpg",
+        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/58_Johannes.jpg",
         "width": 1131,
         "height": 1600
       },
@@ -513,10 +513,10 @@ export const galleryAlbums: GalleryAlbum[] = [
         "height": 1600
       },
       {
-        "id": "amx-61-portraet-14",
-        "title": "Porträt 14",
-        "src": "/gallery/albums/assetmetrix-christmas-party-2026/61_Portraet_14.jpg",
-        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/61_Portraet_14.jpg",
+        "id": "amx-61-nico",
+        "title": "Nico",
+        "src": "/gallery/albums/assetmetrix-christmas-party-2026/61_Nico.jpg",
+        "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/61_Nico.jpg",
         "width": 1131,
         "height": 1600
       },
@@ -3414,10 +3414,10 @@ export const galleryImages: GalleryFlatImage[] = [
     "albumTitle": "AssetMetrix · Christmas Party 2026"
   },
   {
-    "id": "amx-03-portraet-1",
-    "title": "Porträt 1",
-    "src": "/gallery/albums/assetmetrix-christmas-party-2026/03_Portraet_1.jpg",
-    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/03_Portraet_1.jpg",
+    "id": "amx-03-jital",
+    "title": "Jital",
+    "src": "/gallery/albums/assetmetrix-christmas-party-2026/03_Jital.jpg",
+    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/03_Jital.jpg",
     "width": 1131,
     "height": 1600,
     "albumSlug": "assetmetrix-christmas-party-2026",
@@ -3514,10 +3514,10 @@ export const galleryImages: GalleryFlatImage[] = [
     "albumTitle": "AssetMetrix · Christmas Party 2026"
   },
   {
-    "id": "amx-13-portraet-2",
-    "title": "Porträt 2",
-    "src": "/gallery/albums/assetmetrix-christmas-party-2026/13_Portraet_2.jpg",
-    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/13_Portraet_2.jpg",
+    "id": "amx-13-andrej",
+    "title": "Andrej",
+    "src": "/gallery/albums/assetmetrix-christmas-party-2026/13_Andrej.jpg",
+    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/13_Andrej.jpg",
     "width": 1131,
     "height": 1600,
     "albumSlug": "assetmetrix-christmas-party-2026",
@@ -3594,10 +3594,10 @@ export const galleryImages: GalleryFlatImage[] = [
     "albumTitle": "AssetMetrix · Christmas Party 2026"
   },
   {
-    "id": "amx-21-portraet-3",
-    "title": "Porträt 3",
-    "src": "/gallery/albums/assetmetrix-christmas-party-2026/21_Portraet_3.jpg",
-    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/21_Portraet_3.jpg",
+    "id": "amx-21-anamaya",
+    "title": "Anamaya",
+    "src": "/gallery/albums/assetmetrix-christmas-party-2026/21_Anamaya.jpg",
+    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/21_Anamaya.jpg",
     "width": 1131,
     "height": 1600,
     "albumSlug": "assetmetrix-christmas-party-2026",
@@ -3614,10 +3614,10 @@ export const galleryImages: GalleryFlatImage[] = [
     "albumTitle": "AssetMetrix · Christmas Party 2026"
   },
   {
-    "id": "amx-23-portraet-4",
-    "title": "Porträt 4",
-    "src": "/gallery/albums/assetmetrix-christmas-party-2026/23_Portraet_4.jpg",
-    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/23_Portraet_4.jpg",
+    "id": "amx-23-nishtha",
+    "title": "Nishtha",
+    "src": "/gallery/albums/assetmetrix-christmas-party-2026/23_Nishtha.jpg",
+    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/23_Nishtha.jpg",
     "width": 1131,
     "height": 1600,
     "albumSlug": "assetmetrix-christmas-party-2026",
@@ -3674,10 +3674,10 @@ export const galleryImages: GalleryFlatImage[] = [
     "albumTitle": "AssetMetrix · Christmas Party 2026"
   },
   {
-    "id": "amx-29-portraet-5",
-    "title": "Porträt 5",
-    "src": "/gallery/albums/assetmetrix-christmas-party-2026/29_Portraet_5.jpg",
-    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/29_Portraet_5.jpg",
+    "id": "amx-29-amal",
+    "title": "Amal",
+    "src": "/gallery/albums/assetmetrix-christmas-party-2026/29_Amal.jpg",
+    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/29_Amal.jpg",
     "width": 1131,
     "height": 1600,
     "albumSlug": "assetmetrix-christmas-party-2026",
@@ -3724,20 +3724,20 @@ export const galleryImages: GalleryFlatImage[] = [
     "albumTitle": "AssetMetrix · Christmas Party 2026"
   },
   {
-    "id": "amx-34-portraet-6",
-    "title": "Porträt 6",
-    "src": "/gallery/albums/assetmetrix-christmas-party-2026/34_Portraet_6.jpg",
-    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/34_Portraet_6.jpg",
+    "id": "amx-34-ziee",
+    "title": "Ziee",
+    "src": "/gallery/albums/assetmetrix-christmas-party-2026/34_Ziee.jpg",
+    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/34_Ziee.jpg",
     "width": 1131,
     "height": 1600,
     "albumSlug": "assetmetrix-christmas-party-2026",
     "albumTitle": "AssetMetrix · Christmas Party 2026"
   },
   {
-    "id": "amx-35-portraet-7",
-    "title": "Porträt 7",
-    "src": "/gallery/albums/assetmetrix-christmas-party-2026/35_Portraet_7.jpg",
-    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/35_Portraet_7.jpg",
+    "id": "amx-35-evert",
+    "title": "Evert",
+    "src": "/gallery/albums/assetmetrix-christmas-party-2026/35_Evert.jpg",
+    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/35_Evert.jpg",
     "width": 1131,
     "height": 1600,
     "albumSlug": "assetmetrix-christmas-party-2026",
@@ -3754,10 +3754,10 @@ export const galleryImages: GalleryFlatImage[] = [
     "albumTitle": "AssetMetrix · Christmas Party 2026"
   },
   {
-    "id": "amx-37-long",
-    "title": "Long",
-    "src": "/gallery/albums/assetmetrix-christmas-party-2026/37_Long.jpg",
-    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/37_Long.jpg",
+    "id": "amx-37-lena",
+    "title": "Lena",
+    "src": "/gallery/albums/assetmetrix-christmas-party-2026/37_Lena.jpg",
+    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/37_Lena.jpg",
     "width": 1131,
     "height": 1600,
     "albumSlug": "assetmetrix-christmas-party-2026",
@@ -3814,30 +3814,30 @@ export const galleryImages: GalleryFlatImage[] = [
     "albumTitle": "AssetMetrix · Christmas Party 2026"
   },
   {
-    "id": "amx-43-portraet-8",
-    "title": "Porträt 8",
-    "src": "/gallery/albums/assetmetrix-christmas-party-2026/43_Portraet_8.jpg",
-    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/43_Portraet_8.jpg",
+    "id": "amx-43-sriranjani",
+    "title": "Sriranjani",
+    "src": "/gallery/albums/assetmetrix-christmas-party-2026/43_Sriranjani.jpg",
+    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/43_Sriranjani.jpg",
     "width": 1131,
     "height": 1600,
     "albumSlug": "assetmetrix-christmas-party-2026",
     "albumTitle": "AssetMetrix · Christmas Party 2026"
   },
   {
-    "id": "amx-44-portraet-9",
-    "title": "Porträt 9",
-    "src": "/gallery/albums/assetmetrix-christmas-party-2026/44_Portraet_9.jpg",
-    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/44_Portraet_9.jpg",
+    "id": "amx-44-petra-2",
+    "title": "Petra",
+    "src": "/gallery/albums/assetmetrix-christmas-party-2026/44_Petra_2.jpg",
+    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/44_Petra_2.jpg",
     "width": 1131,
     "height": 1600,
     "albumSlug": "assetmetrix-christmas-party-2026",
     "albumTitle": "AssetMetrix · Christmas Party 2026"
   },
   {
-    "id": "amx-45-portraet-10",
-    "title": "Porträt 10",
-    "src": "/gallery/albums/assetmetrix-christmas-party-2026/45_Portraet_10.jpg",
-    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/45_Portraet_10.jpg",
+    "id": "amx-45-mathis",
+    "title": "Mathis",
+    "src": "/gallery/albums/assetmetrix-christmas-party-2026/45_Mathis.jpg",
+    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/45_Mathis.jpg",
     "width": 1131,
     "height": 1600,
     "albumSlug": "assetmetrix-christmas-party-2026",
@@ -3854,20 +3854,20 @@ export const galleryImages: GalleryFlatImage[] = [
     "albumTitle": "AssetMetrix · Christmas Party 2026"
   },
   {
-    "id": "amx-47-kristina",
-    "title": "Kristina",
-    "src": "/gallery/albums/assetmetrix-christmas-party-2026/47_Kristina.jpg",
-    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/47_Kristina.jpg",
+    "id": "amx-47-krishna",
+    "title": "Krishna",
+    "src": "/gallery/albums/assetmetrix-christmas-party-2026/47_Krishna.jpg",
+    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/47_Krishna.jpg",
     "width": 1131,
     "height": 1600,
     "albumSlug": "assetmetrix-christmas-party-2026",
     "albumTitle": "AssetMetrix · Christmas Party 2026"
   },
   {
-    "id": "amx-48-portraet-11",
-    "title": "Porträt 11",
-    "src": "/gallery/albums/assetmetrix-christmas-party-2026/48_Portraet_11.jpg",
-    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/48_Portraet_11.jpg",
+    "id": "amx-48-nuria",
+    "title": "Nuria",
+    "src": "/gallery/albums/assetmetrix-christmas-party-2026/48_Nuria.jpg",
+    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/48_Nuria.jpg",
     "width": 1131,
     "height": 1600,
     "albumSlug": "assetmetrix-christmas-party-2026",
@@ -3904,10 +3904,10 @@ export const galleryImages: GalleryFlatImage[] = [
     "albumTitle": "AssetMetrix · Christmas Party 2026"
   },
   {
-    "id": "amx-52-felina",
-    "title": "Felina",
-    "src": "/gallery/albums/assetmetrix-christmas-party-2026/52_Felina.jpg",
-    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/52_Felina.jpg",
+    "id": "amx-52-feline",
+    "title": "Feline",
+    "src": "/gallery/albums/assetmetrix-christmas-party-2026/52_Feline.jpg",
+    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/52_Feline.jpg",
     "width": 1131,
     "height": 1600,
     "albumSlug": "assetmetrix-christmas-party-2026",
@@ -3944,30 +3944,30 @@ export const galleryImages: GalleryFlatImage[] = [
     "albumTitle": "AssetMetrix · Christmas Party 2026"
   },
   {
-    "id": "amx-56-gazi",
-    "title": "Gazi",
-    "src": "/gallery/albums/assetmetrix-christmas-party-2026/56_Gazi.jpg",
-    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/56_Gazi.jpg",
+    "id": "amx-56-gouri",
+    "title": "Gouri",
+    "src": "/gallery/albums/assetmetrix-christmas-party-2026/56_Gouri.jpg",
+    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/56_Gouri.jpg",
     "width": 1131,
     "height": 1600,
     "albumSlug": "assetmetrix-christmas-party-2026",
     "albumTitle": "AssetMetrix · Christmas Party 2026"
   },
   {
-    "id": "amx-57-portraet-12",
-    "title": "Porträt 12",
-    "src": "/gallery/albums/assetmetrix-christmas-party-2026/57_Portraet_12.jpg",
-    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/57_Portraet_12.jpg",
+    "id": "amx-57-caecilia",
+    "title": "Cäcilia",
+    "src": "/gallery/albums/assetmetrix-christmas-party-2026/57_Caecilia.jpg",
+    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/57_Caecilia.jpg",
     "width": 1131,
     "height": 1600,
     "albumSlug": "assetmetrix-christmas-party-2026",
     "albumTitle": "AssetMetrix · Christmas Party 2026"
   },
   {
-    "id": "amx-58-portraet-13",
-    "title": "Porträt 13",
-    "src": "/gallery/albums/assetmetrix-christmas-party-2026/58_Portraet_13.jpg",
-    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/58_Portraet_13.jpg",
+    "id": "amx-58-johannes",
+    "title": "Johannes",
+    "src": "/gallery/albums/assetmetrix-christmas-party-2026/58_Johannes.jpg",
+    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/58_Johannes.jpg",
     "width": 1131,
     "height": 1600,
     "albumSlug": "assetmetrix-christmas-party-2026",
@@ -3994,10 +3994,10 @@ export const galleryImages: GalleryFlatImage[] = [
     "albumTitle": "AssetMetrix · Christmas Party 2026"
   },
   {
-    "id": "amx-61-portraet-14",
-    "title": "Porträt 14",
-    "src": "/gallery/albums/assetmetrix-christmas-party-2026/61_Portraet_14.jpg",
-    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/61_Portraet_14.jpg",
+    "id": "amx-61-nico",
+    "title": "Nico",
+    "src": "/gallery/albums/assetmetrix-christmas-party-2026/61_Nico.jpg",
+    "thumb": "/gallery/albums/assetmetrix-christmas-party-2026/thumbs/61_Nico.jpg",
     "width": 1131,
     "height": 1600,
     "albumSlug": "assetmetrix-christmas-party-2026",
